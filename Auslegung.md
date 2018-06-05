@@ -1,5 +1,10 @@
 Skizze mit Bezeichnungen:
-[[https://github.com/schnaader/hda-projekt2/blob/master/Skizze.png]]
+
+[[https://github.com/schnaader/hda-projekt2/blob/master/Bilder/Skizze.png]]
+
+Erläuterung der verwendeten Symbole:
+
+[[https://github.com/schnaader/hda-projekt2/blob/master/Bilder/Symbole.gif]]
 
 Unsere Überlegungen führten zu folgenden Erkenntnissen:
 
