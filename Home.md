@@ -1,3 +1,5 @@
-Welcome to the hda-projekt2 wiki!
+Willkommen beim hda-projekt2 Wiki!
 
-[[Notizen Dimensionierung des Aufbaus|Dimensions]]
+[[Aufgabenstellung|Aufgaben]]
+
+[[Notizen Dimensionierung des Aufbaus|Auslegung]]
